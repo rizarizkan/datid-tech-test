@@ -1,1 +1,0 @@
-# datid-tech-test
